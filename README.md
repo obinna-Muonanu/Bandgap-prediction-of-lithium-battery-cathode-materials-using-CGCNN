@@ -1,7 +1,13 @@
 # Predicting Battery Material Properties with Machine Learning
 ---
 
-## 1. Aim of the project
+## 1. Introduction
+
+When it comes to identifying potential cathode electrode materials, bandgap and formation energy are important properties that are considered. Band gap is the difference in energy level between the valence band and the conduction band. It provides insights into a material's electronic structure and its ability to support electron transport.
+
+Formation energy is a fundamental property that quantifies the energy change during the formation of a compound from its constituent elements. It provides insights of the thermodynamic stability of the material. Despite the importance of these properties, identifying suitable electrode materials requires considering other properties like lithium-ion diffusivity, operating voltage, structural stability during cycling and so on. Therefore, bandgap and formation energy does not independently determine a material's electrochemical suitability for use as a cathode electrode.
+
+## 2. Aim of the project
 
 Batteries in phones and electric cars use cathode materials made of **lithium (Li)**, **a transition metal (TM)** such as iron, cobalt or nickel, and **oxygen (O)**. Before anyone makes a new material, it helps to know two things about it:
 
@@ -18,7 +24,7 @@ The project set out to answer three questions:
 
 ---
 
-## 2. The data
+## 3. The data
 
 - **Source:** [Materials Project](https://materialsproject.org/), a free database of material properties computed by simulation.
 - **Materials:** 5,169 compounds containing lithium, oxygen and one of seven transition metals: **Fe, Co, Ni, Mn, Ti, V or Cr**.
@@ -32,7 +38,7 @@ About 16% of the materials are metals (band gap = 0), 68% are semiconductors and
 
 ---
 
-## 3. Approach
+## 4. Approach
 
 ### Notebook 1: `Battery_Research.ipynb` (classical machine learning)
 
@@ -61,7 +67,7 @@ Instead of summarising a material as a list of averages, a **Crystal Graph Convo
 
 ---
 
-## 4. Results
+## 5. Results
 
 **Evaluation metrics**
 
